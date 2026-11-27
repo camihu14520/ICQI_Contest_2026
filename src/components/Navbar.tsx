@@ -24,7 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'overview', label: '競賽首頁', icon: Award },
     { id: 'timeline', label: '重要時程', icon: Calendar },
     { id: 'awards', label: '競賽獎項', icon: Award },
-    { id: 'register', label: '線上報名', icon: FileText, highlight: true },
+    { id: 'finals', label: '入圍名單', icon: FileText, highlight: true },
     { id: 'faq', label: '常見問題', icon: HelpCircle },
     { id: 'downloads', label: '下載專區', icon: Download }
   ];

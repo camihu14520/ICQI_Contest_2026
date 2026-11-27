@@ -20,8 +20,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   onRegisterClick,
   onDownloadsClick
 }) => {
-  // Countdown to 2026-11-21 23:59:59 (Deadline)
-  const deadlineDate = new Date('2026-11-21T23:59:59').getTime();
+  // Countdown to finals check-in, 2026-12-04 08:30 Taipei time
+  const deadlineDate = new Date('2026-12-04T08:30:00+08:00').getTime();
   const [timeLeft, setTimeLeft] = useState<{
     days: number;
     hours: number;
@@ -63,7 +63,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         <div className="flex flex-wrap items-center gap-2.5 mb-6">
           <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
             <CheckCircle2 className="w-4 h-4 text-emerald-300" />
-            2026 全國競賽 · 即日起開放線上報名中
+            報名已截止 · 12 月 4 日決賽
           </span>
         </div>
 
@@ -108,7 +108,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 onClick={onRegisterClick}
                 className="px-6 py-3.5 rounded-xl font-bold text-base bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white shadow-lg shadow-cyan-500/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center gap-2.5 cursor-pointer"
               >
-                <span>立即填寫線上報名</span>
+                <span>查看入圍名單</span>
                 <ArrowRight className="w-5 h-5" />
               </button>
 
@@ -196,7 +196,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                   </div>
                   <div>
                     <strong className="text-white block text-sm">實作組與創意構想組雙軌</strong>
-                    無論已有雛型原型或前瞻創意提案皆可報名角逐。
+                    實作組與創意構想組分別進行決賽評選。
                   </div>
                 </div>
 
@@ -205,8 +205,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                     3
                   </div>
                   <div>
-                    <strong className="text-white block text-sm">線上即時登記與證號核發</strong>
-                    送出報名後立即核發專屬參賽證號，初審名單將於官網統一公告。
+                    <strong className="text-white block text-sm">12 月 4 日決賽議程</strong>
+                    08:30 報到，14:15 大合照結束。詳細時段見決賽議程。
                   </div>
                 </div>
               </div>
@@ -217,10 +217,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <div className="flex items-center justify-between border-b border-slate-700/60 pb-3">
                 <div className="flex items-center gap-2 text-cyan-400">
                   <Clock className="w-4 h-4 animate-pulse" />
-                  <span className="text-xs font-bold tracking-wide uppercase">報名與繳件截止倒數</span>
+                  <span className="text-xs font-bold tracking-wide uppercase">決賽開始倒數</span>
                 </div>
                 <span className="text-xs px-2.5 py-0.5 rounded bg-rose-500/20 text-rose-300 border border-rose-500/30 font-semibold">
-                  2026/11/21 23:59 截止
+                  2026/12/04 08:30 報到
                 </span>
               </div>
 
@@ -246,7 +246,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
               {/* Quick dates summary */}
               <div className="flex items-center justify-between text-xs text-slate-300 pt-1">
-                <span>11/25 (三) 公布決賽名單</span>
+                <span>報名已於 11/21 截止</span>
                 <span className="text-slate-500">•</span>
                 <span className="font-semibold text-cyan-300">12/04 (五) 實體決賽展評</span>
               </div>

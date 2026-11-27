@@ -1,0 +1,502 @@
+[
+  {
+    "id": "AI 實作組",
+    "teams": [
+      {
+        "team": "Photon AI（光子智造隊）",
+        "title": "整合大型語言模型與貝氏最佳化之高效率矽光子光柵耦合器智慧逆向設計平台",
+        "subtitle": "An LLM-Enabled Bayesian Optimization System for Accelerated Inverse Design of High-Efficiency Silicon Photonics Grating Couplers"
+      },
+      {
+        "team": "西四取四",
+        "title": "故障透視：多模態AI機電故障3D診斷與除錯系統",
+        "subtitle": ""
+      },
+      {
+        "team": "214",
+        "title": "適用複雜環境之AI 智慧充電排程系統",
+        "subtitle": ""
+      },
+      {
+        "team": "MegaNight",
+        "title": "FlowCharge 智慧能源共享服務機器人",
+        "subtitle": "FlowCharge Smart Energy Sharing And Service Robot"
+      },
+      {
+        "team": "歐姆蛋",
+        "title": "Q-Engine-基於量子張量網路的邊緣端LLM推理加速引擎",
+        "subtitle": ""
+      },
+      {
+        "team": "戴仲裕之手",
+        "title": "複合式自適應機械手臂夾爪開發",
+        "subtitle": ""
+      },
+      {
+        "team": "電腦嘛ㄟ揀土豆",
+        "title": "花生智慧辨識與自動分選系統",
+        "subtitle": "AI-Based Peanut Recognition and Automatic Sorting System"
+      },
+      {
+        "team": "雲界智慧",
+        "title": "車載式三軸振動監測與邊緣人工智慧異常辨識系統",
+        "subtitle": ""
+      },
+      {
+        "team": "智築未來",
+        "title": "AIoT智慧低碳建築節能系統",
+        "subtitle": "AIoT Smart Low-Carbon Building Energy Management System"
+      },
+      {
+        "team": "氣壓群雄",
+        "title": "AirSentinel：工業氣壓管線 AI 異常診斷與智慧預警系統",
+        "subtitle": "AirSentinel: AI Anomaly Diagnosis and Smart Early Warning System for Industrial Pneumatic Pipelines"
+      },
+      {
+        "team": "台北順起來",
+        "title": "基於邊緣流量行為辨識之低延遲多路徑智慧調度系統",
+        "subtitle": "Edge-Based Real-Time Traffic Classification and Low-Latency Multipath Scheduling System"
+      },
+      {
+        "team": "UltraGrammer",
+        "title": "論文網路",
+        "subtitle": "Paper Network"
+      },
+      {
+        "team": "智取神奇海螺",
+        "title": "貨運司機無線電語音AI路況整合助手系統",
+        "subtitle": "AI Voice Traffic Assistant for Truck Drivers with Mandarin–Taiwanese Speech Recognition on Raspberry Pi"
+      },
+      {
+        "team": "大氣與AI實驗廳",
+        "title": "基於ERA5之臺灣海域季節風能資源優先開發區評估",
+        "subtitle": ""
+      },
+      {
+        "team": "Codemind",
+        "title": "結合知識圖譜診斷與教材檢索之教師可控 AI 程式學習輔助系統",
+        "subtitle": ""
+      },
+      {
+        "team": "輔不扶",
+        "title": "AI智能秘書",
+        "subtitle": "AI Smart Secretary"
+      },
+      {
+        "team": "大延畢",
+        "title": "劇本進化論 觀眾共創的AI影視系統",
+        "subtitle": "Script Evolution: Interactive AI Storytelling Powered by Audience Co-Creation"
+      },
+      {
+        "team": "金多絢田中杏奈直井玲asa的寶寶們",
+        "title": "mobileASR：  結合即時語音辨識與大型語言模型之課堂學習輔助系統",
+        "subtitle": "mobileASR: A Lecture Learning Assistant Combining  Real-Time Speech Recognition and Large Language Models"
+      },
+      {
+        "team": "對對隊",
+        "title": "應用於廢棄玩具回收之自適應多模態光譜感測系統",
+        "subtitle": ""
+      },
+      {
+        "team": "邊緣智臂隊",
+        "title": "FPGA 邊緣 AI 雙臂協同分揀系統",
+        "subtitle": "FPGA Edge-AI Dual-Arm Collaborative Sorting System"
+      },
+      {
+        "team": "bruh",
+        "title": "文有所屬：以大型語言模型實現信件與公文的智慧分類與分派",
+        "subtitle": ""
+      },
+      {
+        "team": "HoL Terminator-隊頭終結者",
+        "title": "期限感知的 AI 雙路徑傳輸控制器：LTE 實體無線鏈路結合模擬低軌衛星鏈路",
+        "subtitle": "Deadline-Aware AI Dual-Path Transmission Controller"
+      },
+      {
+        "team": "順順利利",
+        "title": "適應性最佳化 AI 馬達故障監測系統",
+        "subtitle": ""
+      },
+      {
+        "team": "旅尋 NEXT",
+        "title": "旅尋 NEXT：行程規劃的 AI 整合編輯環境",
+        "subtitle": "LvSyn NEXT: An AI-Powered Integrated Editing Environment for Trip Planning"
+      },
+      {
+        "team": "我想不到隊",
+        "title": "Fault-V：面向邊緣 AI 推論的 RISC-V 自訂指令 SoC - 以開源 SKY130 製程完成投片前版圖與 PPA 驗 證",
+        "subtitle": ""
+      },
+      {
+        "team": "究極釣魚隊",
+        "title": "台灣淡海水魚類即時影像偵測與物種辨識系統",
+        "subtitle": ""
+      },
+      {
+        "team": "InsightLab 智析實驗室",
+        "title": "InsightFlow AI｜智慧資料分析與決策輔助平台",
+        "subtitle": "InsightFlow AI: Intelligent Data Analytics and Decision Support Platform"
+      },
+      {
+        "team": "Dancin' Joy",
+        "title": "有限算力下以迭代式聯賽與專屬剋星訓練之 F-16 視距內空戰強化學習代理人",
+        "subtitle": "An F-16 Within-Visual-Range Air Combat Reinforcement Learning Agent Trained with Iterated League Play and Dedicated Exploiters under Limited Computational Resources"
+      },
+      {
+        "team": "毫汙懸念",
+        "title": "mmWave 雷達結合 AIoT 之智慧海洋汙染偵測系統",
+        "subtitle": "Intelligent Ocean Pollution Detection System Based on Millimeter-Wave Radar and AIoT"
+      },
+      {
+        "team": "新世紀福德正神的南無戰鬥陀螺",
+        "title": "SpamGuard：融合語意特徵與AI查核代理之端雲雙層詐騙簡訊防護系統",
+        "subtitle": "SpamGuard: An Edge-Cloud Hybrid Scam SMS Defense System Fusing Semantic Features and AI Fact-Checking Agents"
+      },
+      {
+        "team": "窩不豬道",
+        "title": "停車系統改善",
+        "subtitle": "Smart Parking System"
+      },
+      {
+        "team": "鼠類監控師",
+        "title": "鼠跡智辨：結合邊緣運算與深度學習之智慧水道鼠患監測系統",
+        "subtitle": "Smart Rodent Detection: An Intelligent Waterway Rodent Monitoring System Integrating Edge Computing and Deep Learning"
+      },
+      {
+        "team": "牙力山大",
+        "title": "AI結合演算法自動牙齒鬆動診斷系統",
+        "subtitle": ""
+      },
+      {
+        "team": "Bang利傷店",
+        "title": "基於人工智慧之傷口分級診斷輔助系統",
+        "subtitle": ""
+      },
+      {
+        "team": "毫米之間",
+        "title": "根尖定位與牙根長度預測：應用於根管治療術前評估",
+        "subtitle": "Root Apex Localization and Root Length Prediction: Application to Preoperative Assessment of Root Canal Treatment"
+      },
+      {
+        "team": "淋機一動",
+        "title": "AI輔助淋巴管定位系統",
+        "subtitle": "AI-Assisted Lymphatic Vessel Localization System"
+      },
+      {
+        "team": "3469",
+        "title": "視障行人智慧導航輔助系統：臺灣街景障礙辨識與邊緣運算平台比較",
+        "subtitle": ""
+      },
+      {
+        "team": "銀足",
+        "title": "銀足 SilverSole：邊緣智慧運算鞋墊之長者 日常步態變化觀察系統",
+        "subtitle": ""
+      },
+      {
+        "team": "義呼百應逐錄中原",
+        "title": "毫米波呼吸讀值可信度分流與可解釋AI應用構想",
+        "subtitle": ""
+      },
+      {
+        "team": "心脈智算",
+        "title": "基於FPGA之雙階段心臟功能預測推論系統",
+        "subtitle": "An FPGA-Based Two-Stage Inference System for Cardiac Function Prediction"
+      },
+      {
+        "team": "寶貝隊",
+        "title": "元氣貝貝－智能疲勞追蹤管家與陪伴系統",
+        "subtitle": "Genki Baby: An Intelligent Fatigue-Tracking and Companion System"
+      },
+      {
+        "team": "肺你所見",
+        "title": "AI輔助肺纖維化自動化分析系統",
+        "subtitle": "AI-Assisted Automated Pulmonary Fibrosis Analysis System"
+      },
+      {
+        "team": "AI四天王",
+        "title": "多模態骨架偵測即時辨識肌少症預測系統",
+        "subtitle": "Real-time Sarcopenia Prediction System Based on Multimodal Skeleton Detection"
+      },
+      {
+        "team": "CarepathAI",
+        "title": "結合規則引擎與大型語言模型之可稽核就醫決策輔助系統",
+        "subtitle": ""
+      },
+      {
+        "team": "AI腳肺機",
+        "title": "基於足印影像與知識蒸餾之邊緣肺功能輔助估測系統",
+        "subtitle": "Edge Pulmonary Function Estimation from Footprint Images via Knowledge Distillation"
+      },
+      {
+        "team": "Doctor X",
+        "title": "運用數位孿生模型評估睡眠呼吸中止症",
+        "subtitle": "Evaluation of Obstructive Sleep Apnea Using a Digital Twin Model"
+      },
+      {
+        "team": "新復",
+        "title": "AI復能系統",
+        "subtitle": ""
+      },
+      {
+        "team": "吾日三省吾身",
+        "title": "肌力訓練磁流體視覺回饋系統",
+        "subtitle": "Ferrofluid Visual Feedback System for Muscle Strength Training"
+      },
+      {
+        "team": "CYRC智慧運動研究隊",
+        "title": "CYRC：結合運動數據分析與生成式 AI 回饋檢核之智慧跑團平台",
+        "subtitle": "CYRC: A Smart Running Club Platform Integrating Exercise Data Analytics and Generative AI Feedback Validation"
+      },
+      {
+        "team": "Inno 8",
+        "title": "多模態人工智慧驅動之醫療耗材與計價整合系統",
+        "subtitle": "Multimodal Artificial Intelligence-Driven Integrated Medical Consumables Management and Billing System"
+      },
+      {
+        "team": "吐奶守護先鋒隊",
+        "title": "基於電腦視覺與 HSV 色彩分析嬰兒吐奶自動偵測與即時警示系統開發",
+        "subtitle": "Development of an Automated Infant Spit-up Detection and Real-Time Alert System Based on Computer Vision and HSV Color Analysis"
+      }
+    ]
+  },
+  {
+    "id": "AI 創意構想組",
+    "teams": [
+      {
+        "team": "勃艮第紅",
+        "title": "RAG 智慧代理人於供應短缺風險評估與安全 存量決策之應用——以模擬半導體銅電鍍液製造商為例",
+        "subtitle": "Application of a RAG-Based Intelligent Agent for Supply Shortage Risk Assessment and Safety Stock Decision-Making: A Case Study of a Simulated Semiconductor Copper Plating Solution Manufacturer"
+      },
+      {
+        "team": "無言以隊",
+        "title": "多模態適性化智慧導學系統",
+        "subtitle": "Multimodal Adaptive Intelligent Tutoring System"
+      },
+      {
+        "team": "Ctrl+She",
+        "title": "智學領航",
+        "subtitle": "EduPilot"
+      },
+      {
+        "team": "人勳惶惶",
+        "title": "生成式AI輔助運算思維教學系統",
+        "subtitle": ""
+      },
+      {
+        "team": "兵將",
+        "title": "規則約束之對話式 AI 客製化工業零件規格推薦系統—以端子台為例",
+        "subtitle": "A Rule-Constrained Conversational AI System for Customized Industrial Component Specification Recommendation: A Case Study of Terminal Blocks"
+      },
+      {
+        "team": "翼電先知",
+        "title": "eVTOL 電池健康狀態整合預測模型與邊緣硬體部署",
+        "subtitle": "An Integrated Model for eVTOL Battery State-of-Health Prediction and Its Deployment on Edge Hardware"
+      },
+      {
+        "team": "金真估",
+        "title": "製造業 AI 多代理動態排程決策系統",
+        "subtitle": "FlexPlan"
+      },
+      {
+        "team": "PowerOn",
+        "title": "通電 AI 實驗室",
+        "subtitle": "PowerOnLab"
+      },
+      {
+        "team": "一波操作零槓五",
+        "title": "CodeField: AI 學習診斷的遊戲化程式學習系統",
+        "subtitle": ""
+      },
+      {
+        "team": "威猛澎澎先生",
+        "title": "基於模仿學習與近端策略最佳化之半導體打線瓷嘴資源管理與動態派工研究",
+        "subtitle": "Capillary Resource Management and Dynamic Dispatching in Semiconductor Wire Bonding Using Imitation Learning and Proximal Policy Optimization"
+      },
+      {
+        "team": "奶蛋棒球隊",
+        "title": "「猩手村」—臺灣手語互動式學習平台",
+        "subtitle": ""
+      },
+      {
+        "team": "結構聽診室",
+        "title": "建築多區監測、異常警示與避難導引輔助系統",
+        "subtitle": ""
+      },
+      {
+        "team": "防詐你我他",
+        "title": "花甲詐攔",
+        "subtitle": "AI fence to stop seniors from getting scammed"
+      },
+      {
+        "team": "Formosan Bear Initiative",
+        "title": "BuddyBear: A Camera-Free Generative AI Companion for Older Adults Living Alone",
+        "subtitle": ""
+      },
+      {
+        "team": "超級萌萌兔",
+        "title": "智慧消防應變資訊支援系統",
+        "subtitle": "AI FireLink"
+      },
+      {
+        "team": "慢一秒工作室（One-Second Pause Lab）",
+        "title": "識詐守門員：轉帳前多代理生成式AI即時阻詐系統",
+        "subtitle": "FraudGuard Agents: A Pre-Transfer Multi-Agent Generative AI System for Real-Time Fraud Interception"
+      },
+      {
+        "team": "白日夢想家",
+        "title": "重大國際事件與政府油價平穩措施下台灣汽 油價格及民生物價之可解釋AI 風險分析構想 （2020–2026）",
+        "subtitle": ""
+      },
+      {
+        "team": "找個毛線隊",
+        "title": "基於多模態視覺之校園浪貓犬智慧辨識與協尋系統",
+        "subtitle": ""
+      },
+      {
+        "team": "TeamA",
+        "title": "油價平穩預警——以規則式模型預測國內汽油調幅並模擬國營油品事業政策成本壓力",
+        "subtitle": "Fuel Price Stabilization Early Warning: A Rule-Based Model for Forecasting Domestic Gasoline Price Adjustments and Simulating Policy Cost Pressure on State-Owned Oil Enterprises"
+      },
+      {
+        "team": "HeartBit",
+        "title": "以多峰符號密度表徵學習與不確定性感知融合進行多模態 ICU 死亡風險預測",
+        "subtitle": "Multimodal ICU Mortality Risk Prediction via Multi-Peak Signed-Density Representation Learning and Uncertainty-Aware Fusion"
+      },
+      {
+        "team": "智傷偵測局",
+        "title": "智護傷口：AI 輔助評估系統",
+        "subtitle": "SmartWound: AI-Assisted Wound Assessment System"
+      },
+      {
+        "team": "脊智未來",
+        "title": "胸椎影像分割與量測系統",
+        "subtitle": "ThorAI"
+      },
+      {
+        "team": "檸檬薄荷草",
+        "title": "醫來我往-AI雙向門診溝通系統",
+        "subtitle": "Care in Dialogue — AI-Assisted Two-Way Outpatient Communication"
+      },
+      {
+        "team": "區間有據",
+        "title": "肺部 EIT 通氣指標的量測誤差來源分解與品質感知可信區間：模擬與公開人體資料上的前導研究",
+        "subtitle": "Measurement Error-Source Decomposition and Quality-Aware Uncertainty Intervals for Lung EIT Ventilation Indices: A Pilot Study on Simulation and Open Human Data"
+      },
+      {
+        "team": "森上煤有鉗",
+        "title": "結合可解釋人工智慧與專業協作之自適應音樂情緒調節平台",
+        "subtitle": "MoodCare AI"
+      },
+      {
+        "team": "文化三傻",
+        "title": "照顧不孤單：多代理人AI支援失能與缺乏病識感患者的臨床與居家照護",
+        "subtitle": "CareMate: A Multi-Agent AI Partner for Clinical and Home Care of Patients with Anosognosia"
+      }
+    ]
+  },
+  {
+    "id": "量子計算實作組",
+    "teams": [
+      {
+        "team": "XYZ",
+        "title": "以 Fermi sea 初態與 Wick 定理古典化 XY-mixer QAOA 的預訓練， 並檢驗關聯符號判準",
+        "subtitle": "Free-fermion warm start for cardinality-constrained QAOA"
+      },
+      {
+        "team": "量子黏菌",
+        "title": "基於量子隨機行走的黏菌路徑選擇優化與模擬研究",
+        "subtitle": "Optimization and Simulation of Slime Mold Path Selection Based on Quantum Random Walks"
+      },
+      {
+        "team": "Q-EDA Team",
+        "title": "支援真實QPU驗證之即時視覺化量子布林電路合成平台",
+        "subtitle": "Omni-QSynth: Logos — Real-Time Visual Quantum Boolean Circuit Synthesis with Real QPU Verification"
+      },
+      {
+        "team": "林鮭鮭全隊",
+        "title": "異質硬體平台下混合式後量子金鑰交換之實作與效能分析",
+        "subtitle": ""
+      },
+      {
+        "team": "BruhCat",
+        "title": "Spike-PQK: 用於 SARS-CoV-2 Spike 胺基酸譜系分類的投影量子核專家模型",
+        "subtitle": "QuSpike-PQK: Projected Quantum Kernel Experts for SARS-CoV-2 Spike Lineage Classification"
+      },
+      {
+        "team": "第1組",
+        "title": "建構量子 Bertrand 啟發式狀態變數：EUA–UKA 碳權市場連動與方向訊號",
+        "subtitle": "Constructing a Quantum Bertrand-Inspired State Variable for EUA–UKA Carbon Allowance Market Linkage and Directional Signals"
+      },
+      {
+        "team": "我愛PC",
+        "title": "訂單簿價格方向預測與持倉選擇：量子核與 QAOA 評估",
+        "subtitle": "Order Book Price Direction Prediction and Position Selection: An Evaluation of Quantum Kernels and QAOA"
+      },
+      {
+        "team": "量子金融",
+        "title": "基於電影資料的傳統與量子推薦系統比較分析",
+        "subtitle": ""
+      },
+      {
+        "team": "量子漫步研究隊（Team QWOLF）",
+        "title": "量子漫步分析股票報酬分布的結構持續性",
+        "subtitle": "A Quantum Walk Approach to Structural Persistence in Stock Return Distributions"
+      },
+      {
+        "team": "我的天",
+        "title": "量子可解釋性推薦系統之模型建構與分析",
+        "subtitle": ""
+      },
+      {
+        "team": "先鋒隊",
+        "title": "基於量子退火技術之智慧物流機械手臂動態路徑優化系統",
+        "subtitle": "Dynamic Path Optimization for Smart Logistics Robotic Arms Using Quantum Annealing"
+      }
+    ]
+  },
+  {
+    "id": "量子計算創意構想組",
+    "teams": [
+      {
+        "team": "自在",
+        "title": "希爾伯特空間旋量準粒子",
+        "subtitle": "Hilbert-space Spinor Quasiparticle"
+      },
+      {
+        "team": "爆破麥克隊",
+        "title": "結合量子近似最佳化演算法之智慧物流配送決策系統",
+        "subtitle": "Intelligent Logistics Delivery Decision-Making System Integrating Quantum Approximate Optimization Algorithm"
+      },
+      {
+        "team": "光子守門人",
+        "title": "QKD-Lab：結合 AI 竊聽判斷的量子金鑰分發模擬平台",
+        "subtitle": "QKD-Lab: A Quantum Key Distribution Simulation Platform with AI-Based Eavesdropping Detection"
+      },
+      {
+        "team": "談及他不如彈吉他",
+        "title": "量子賽博防禦：動態網路微隔離自癒架構",
+        "subtitle": "Quantum Cyber ​​Defense: A Dynamic Network Micro-segmentation and Self-healing Architecture"
+      },
+      {
+        "team": "孤電子隊",
+        "title": "FHIR-QGuard：面向跨院緊急醫療與遠距會診之雙軌分級後量子混合傳輸協定",
+        "subtitle": "FHIR-QGuard: A Dual-Track Tiered Post-Quantum Hybrid Transport Protocol for Inter-Hospital Emergency Care and Teleconsultation"
+      },
+      {
+        "team": "Never Q-ReST",
+        "title": "Q-ReST：以量子振幅估計與振幅放大實現供應鏈授信網路之反向壓力測試",
+        "subtitle": "Q-ReST: Quantum Reverse Stress Testing of Supply-Chain Credit Networks via Amplitude Estimation and Amplification"
+      },
+      {
+        "team": "逢原過節",
+        "title": "量子準備型企業投資決策平台—以電信業多專案投資組合選擇為例",
+        "subtitle": ""
+      },
+      {
+        "team": "量子診斷員",
+        "title": "量子健檢門診",
+        "subtitle": ""
+      }
+    ]
+  }
+]

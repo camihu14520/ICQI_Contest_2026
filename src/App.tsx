@@ -9,18 +9,13 @@ import { HeroSection } from './components/HeroSection';
 import { AboutSection } from './components/AboutSection';
 import { TimelineSection } from './components/TimelineSection';
 import { AwardsSection } from './components/AwardsSection';
-import { RegistrationForm } from './components/RegistrationForm';
+import { FinalsSection } from './components/FinalsSection';
 import { DownloadsSection } from './components/DownloadsSection';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
-import { CompetitionRegistration } from './types/competition';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<string>('overview');
-
-  const handleRegistrationCompleted = (reg: CompetitionRegistration) => {
-    // Keep updated state
-  };
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans">
@@ -36,15 +31,13 @@ export default function App() {
         {activeTab === 'overview' && (
           <>
             <HeroSection
-              onRegisterClick={() => setActiveTab('register')}
+              onRegisterClick={() => setActiveTab('finals')}
               onDownloadsClick={() => setActiveTab('downloads')}
             />
             <AboutSection />
-            <TimelineSection onRegisterClick={() => setActiveTab('register')} />
+            <TimelineSection onRegisterClick={() => setActiveTab('finals')} />
             <AwardsSection />
-            <RegistrationForm
-              onSuccessfulSubmit={handleRegistrationCompleted}
-            />
+            <FinalsSection />
             <DownloadsSection />
             <FaqSection />
           </>
@@ -52,7 +45,7 @@ export default function App() {
 
         {activeTab === 'timeline' && (
           <div className="py-8">
-            <TimelineSection onRegisterClick={() => setActiveTab('register')} />
+            <TimelineSection onRegisterClick={() => setActiveTab('finals')} />
           </div>
         )}
 
@@ -62,11 +55,9 @@ export default function App() {
           </div>
         )}
 
-        {activeTab === 'register' && (
+        {activeTab === 'finals' && (
           <div className="py-8">
-            <RegistrationForm
-              onSuccessfulSubmit={handleRegistrationCompleted}
-            />
+            <FinalsSection />
           </div>
         )}
 

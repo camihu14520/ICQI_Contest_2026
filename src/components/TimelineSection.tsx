@@ -43,11 +43,11 @@ export const TimelineSection: React.FC<TimelineSectionProps> = ({ onRegisterClic
     {
       num: '04',
       title: '決賽實體展示、審查與頒獎典禮',
-      date: '2026年12月4日(星期五) 09:00 ~ 17:00',
+      date: '2026年12月4日(星期五) 08:30 ~ 14:15',
       startDate: new Date('2026-12-04T00:00:00'),
       endDate: new Date('2026-12-04T23:59:59'),
       defaultBadge: '實體決賽',
-      desc: '參賽隊伍需展示其實體作品、系統Demo或成果影片。上午 09:00 前完成攤位佈置。每隊進行 7 分鐘作品展示簡報與評審委員提問答詢。當日舉行頒獎典禮。',
+      desc: '08:30 報到，09:00 佈置，接著兩輪評分、開幕、中場休息、頒獎與大合照。完整時段見決賽議程。',
       location: '中原大學體育館 2 樓副館 (桃園市中壢區中北路200號)'
     }
   ];
@@ -151,10 +151,10 @@ export const TimelineSection: React.FC<TimelineSectionProps> = ({ onRegisterClic
             </div>
             <div>
               <h4 className="text-base font-bold text-slate-900 mb-1">
-                重要提醒：請及早完成線上報名與授權書上傳
+                報名已截止，請查看 12 月 4 日決賽議程
               </h4>
               <p className="text-sm text-slate-600">
-                報名截止日為 2026/11/21(六) 23:59。完成線上送出後系統將即時產生「專屬參賽證號」，負責人亦將收到審核通知信。
+                線上報名已於 2026/11/21 23:59 截止。決賽當天 08:30 開始報到，14:15 大合照結束。
               </p>
             </div>
           </div>
@@ -164,7 +164,7 @@ export const TimelineSection: React.FC<TimelineSectionProps> = ({ onRegisterClic
             className="w-full sm:w-auto px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-md shadow-blue-500/20 transition-all flex items-center justify-center gap-2 shrink-0 cursor-pointer"
           >
             <Send className="w-4 h-4" />
-            <span>前往報名表單</span>
+            <span>查看入圍名單</span>
           </button>
         </div>
 

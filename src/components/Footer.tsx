@@ -68,10 +68,10 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
               </li>
               <li>
                 <button 
-                  onClick={() => { setActiveTab('register'); scrollToTop(); }}
+                  onClick={() => { setActiveTab('finals'); scrollToTop(); }}
                   className="hover:text-cyan-400 transition-colors text-cyan-300 font-medium cursor-pointer"
                 >
-                  前往線上分步報名
+                  查看入圍名單
                 </button>
               </li>
               <li>

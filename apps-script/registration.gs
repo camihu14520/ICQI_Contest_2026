@@ -31,6 +31,10 @@ function doPost(e) {
       return jsonResponse({ result: 'error', message: '系統忙碌，請稍後再試' });
     }
 
+    if (isRegistrationClosed()) {
+      return jsonResponse({ result: 'error', message: '報名已於 2026/11/21 23:59 截止' });
+    }
+
     if (!e || !e.postData || !e.postData.contents) {
       return jsonResponse({ result: 'error', message: '沒有收到報名資料' });
     }
@@ -59,6 +63,11 @@ function doPost(e) {
   } finally {
     if (locked) lock.releaseLock();
   }
+}
+
+function isRegistrationClosed() {
+  var deadline = new Date('2026-11-21T15:59:59Z');
+  return Date.now() > deadline.getTime();
 }
 
 function jsonResponse(payload) {
