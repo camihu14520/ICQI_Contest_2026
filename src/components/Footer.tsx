@@ -20,9 +20,9 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
               <img 
-                src="/assets/logo.png" 
-                alt="CYCU ICQI Logo" 
-                className="h-14 w-auto object-contain bg-white/95 p-1.5 rounded-xl"
+                src={`${import.meta.env.BASE_URL}assets/logo.png`}
+                alt="中原大學智慧運算與量子資訊學院"
+                className="h-14 w-auto max-w-full object-contain bg-white/95 p-1.5 rounded-xl"
               />
             </div>
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-md">
