@@ -98,7 +98,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </p>
               <p>
                 <span className="text-slate-400">共同主辦單位：</span>
-                <span className="font-semibold text-cyan-200">凱衛資訊股份有限公司</span>
+                <span className="font-semibold text-cyan-200">凱衛資訊股份有限公司（K WAY Information Corporation）</span>
               </p>
             </div>
 

@@ -112,7 +112,7 @@ export const AboutSection: React.FC = () => {
             <Code2 className="w-6 h-6 text-purple-600 mb-3" />
             <h4 className="text-base font-bold text-slate-900 mb-1">決賽展示審查</h4>
             <p className="text-xs text-slate-600 leading-relaxed">
-              決賽入圍隊伍自印 <strong>A0 尺寸直式海報</strong> 現場展示，並進行 <strong>7 分鐘</strong> 之口頭簡報與評審問答（中英文皆可）。
+              決賽入圍隊伍自印 <strong>A0 尺寸直式海報</strong> 現場展示，並進行 <strong>4 分鐘</strong>口頭簡報與 <strong>1 分鐘</strong>評審問答（中英文皆可）。
             </p>
           </div>
         </div>
@@ -209,7 +209,7 @@ export const AboutSection: React.FC = () => {
               </div>
               <div>
                 <span className="font-bold text-slate-900">企業贊助廠商：</span>
-                <span className="text-blue-700 font-semibold">凱衛資訊股份有限公司 (KeyWare Information Technology)</span>
+                <span className="text-blue-700 font-semibold">凱衛資訊股份有限公司（K WAY Information Corporation）</span>
               </div>
             </div>
           </div>

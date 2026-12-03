@@ -32,7 +32,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab }) => {
               <div>主辦單位：中原大學智慧運算與量子資訊學院</div>
               <div className="text-cyan-300">協辦單位：中原大學競爭力發展中心</div>
               <div>指導補助：教育部高等教育深耕計畫、精進校務經營補助計畫</div>
-              <div>企業贊助：凱衛資訊股份有限公司 (KeyWare Information Technology)</div>
+              <div>企業贊助：凱衛資訊股份有限公司（K WAY Information Corporation）</div>
             </div>
           </div>
 
